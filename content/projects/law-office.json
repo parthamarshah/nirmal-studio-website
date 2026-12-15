@@ -14,7 +14,7 @@
     "custom": []
   },
   "cover": {
-    "image": "enscape-2026-09-16-12-12-25",
+    "image": "enscape-2026-09-16-12-38-18",
     "crop": null,
     "phoneImage": null,
     "phoneCrop": null
@@ -127,7 +127,7 @@
       "rotation": 0,
       "crop": null,
       "hidden": false,
-      "showTag": false
+      "showTag": true
     },
     {
       "id": "enscape-2026-09-16-12-12-25",
@@ -175,9 +175,14 @@
       "type": "render",
       "caption": "",
       "rotation": 0,
-      "crop": null,
+      "crop": {
+        "x": 0.12236,
+        "y": 0,
+        "w": 0.75528,
+        "h": 1
+      },
       "hidden": false,
-      "showTag": false
+      "showTag": true
     }
   ]
 }
