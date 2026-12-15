@@ -37,7 +37,12 @@
           }
         ]
       },
-      "images": []
+      "images": [
+        {
+          "image": "nishee-home-11-05-26-2-photo",
+          "shape": "original"
+        }
+      ]
     },
     {
       "id": "drawings",
