@@ -2,7 +2,7 @@
   "slug": "citadel-tower",
   "previousSlugs": [],
   "order": 1,
-  "hidden": false,
+  "hidden": true,
   "deleted": false,
   "name": "The Citadel Tower",
   "facts": {
