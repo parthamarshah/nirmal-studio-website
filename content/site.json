@@ -78,7 +78,8 @@
   },
   "homepage": {
     "hero": {
-      "project": "citadel-tower"
+      "project": "nishee-house",
+      "image": "nishee-home-11-05-26-2-photo"
     },
     "focus": {
       "project": "terra-row-houses"
@@ -90,8 +91,8 @@
       "project": "nishee-house"
     },
     "shareImage": {
-      "project": "citadel-tower",
-      "image": "exterior-landscape"
+      "project": "nishee-house",
+      "image": "nishee-home-11-05-26-1-photo"
     }
   },
   "sections": {
