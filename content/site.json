@@ -78,27 +78,29 @@
   },
   "homepage": {
     "hero": {
-      "project": "nishee-house"
+      "project": "nishee-house",
+      "image": "nishee-home-11-05-26-2-photo"
     },
     "focus": {
-      "project": "terra-row-houses"
+      "project": "jewelry-store",
+      "image": "gallery-3"
     },
     "philosophy": {
-      "project": "dolomite-factory-office"
+      "project": "law-office",
+      "image": "gallery-2"
     },
     "timeline": {
-      "project": "nishee-house"
+      "project": "jewelry-store"
     },
     "shareImage": {
-      "project": "citadel-tower",
-      "image": "exterior-landscape"
+      "project": "nishee-house"
     }
   },
   "sections": {
     "statement": true,
     "focusImage": true,
     "philosophy": true,
-    "ideaTimeline": true,
+    "ideaTimeline": false,
     "featuredProjects": true,
     "studio": true,
     "process": true,
