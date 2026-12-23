@@ -8,13 +8,13 @@
   "facts": {
     "type": "Residential",
     "city": "Ahmedabad",
-    "status": null,
+    "status": "under-construction",
     "siteArea": null,
     "builtUpArea": null,
     "custom": []
   },
   "cover": {
-    "image": null,
+    "image": "nishee-home-11-05-26-2-photo",
     "crop": null,
     "phoneImage": null,
     "phoneCrop": null
@@ -56,6 +56,36 @@
       "id": "drawings-ground-floor",
       "file": "drawings-ground-floor.jpg",
       "type": "drawing",
+      "caption": "",
+      "rotation": 0,
+      "crop": null,
+      "hidden": false,
+      "showTag": false
+    },
+    {
+      "id": "nishee-home-11-05-26-2-photo",
+      "file": "nishee-home-11-05-26-2---photo-d191bb9610.jpg",
+      "type": "render",
+      "caption": "",
+      "rotation": 0,
+      "crop": null,
+      "hidden": false,
+      "showTag": false
+    },
+    {
+      "id": "nishee-home-11-05-26-1-photo",
+      "file": "nishee-home-11-05-26-1---photo-eb14b01aca.jpg",
+      "type": "render",
+      "caption": "",
+      "rotation": 0,
+      "crop": null,
+      "hidden": false,
+      "showTag": false
+    },
+    {
+      "id": "nishee-home-11-05-26-3-photo",
+      "file": "nishee-home-11-05-26-3---photo-7197b10c4a.jpg",
+      "type": "render",
       "caption": "",
       "rotation": 0,
       "crop": null,
