@@ -16,8 +16,13 @@
   "cover": {
     "image": "nishee-home-11-05-26-2-photo",
     "crop": null,
-    "phoneImage": null,
-    "phoneCrop": null
+    "phoneImage": "nishee-home-11-05-26-1-photo",
+    "phoneCrop": {
+      "x": 0.05527,
+      "y": 0,
+      "w": 0.45,
+      "h": 1
+    }
   },
   "sections": [
     {
